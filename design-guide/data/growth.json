@@ -1,0 +1,942 @@
+[
+ {
+  "id": 1,
+  "group": "设计服务",
+  "status": "B · 买家评价",
+  "title": "作品集单页诊断",
+  "who": "求职学生 · 按页反馈",
+  "proof": "Fiverr 上 Teodora 的作品集评审项目有买家评价，能核对有人为反馈付费。",
+  "way": "在小红书展示同一页修改前后，免费给一条可执行建议。有明确岗位与交稿日期，再报价做批注和复查。",
+  "ai": "WorkBuddy 整理问题，Figma 手动圈注。",
+  "action": "先给 3 人看同一份脱敏样张，记录愿意提交页面和询价的人数，不承诺录用。",
+  "links": [
+   [
+    "评审与评价",
+    "https://www.fiverr.com/uxdesignbyteo/review-your-ux-portfolio"
+   ],
+   [
+    "技能结构",
+    "https://open.workbuddy.cn/docs/skill"
+   ]
+  ]
+ },
+ {
+  "id": 2,
+  "group": "AI 网站",
+  "status": "A · 收款记录",
+  "title": "视频工作流工具按月收费",
+  "who": "电商品牌 · 订阅或点数",
+  "proof": "Wireflow AI 的 Whop 收款数据可查。自然搜索贡献大是经营者自述，无法从收款总额推导。",
+  "way": "为“产品图转旋转展示视频”做一页真实输入和成片，搜索访客先试一段，再选择批量导出。",
+  "ai": "Codex 做试用页，剪映核对镜头。",
+  "action": "逐词统计试用、导出、首次付费和每次生成成本。产品细节失真时暂停自动交付。",
+  "links": [
+   [
+    "收款页",
+    "https://trustmrr.com/startup/wireflow-ai"
+   ],
+   [
+    "搜索指南",
+    "https://developers.google.com/search/docs/fundamentals/seo-starter-guide?hl=zh-cn"
+   ]
+  ]
+ },
+ {
+  "id": 3,
+  "group": "AI 游戏",
+  "status": "C · 平台案例",
+  "title": "免费游戏接入自选激励广告",
+  "who": "休闲玩家 · 广告分成",
+  "proof": "Google 案例披露 Refuel Games 的整体广告收入增长 17%，对应特定手游与广告实验。",
+  "way": "用短视频展示挑战关卡，玩家失败时可自愿看广告换一次重试，同时保留正常重玩入口。",
+  "ai": "AI 写关卡测试，游戏引擎与 AdMob 接入由开发者验收。",
+  "action": "比较广告前后的次日回访、每千次展示收入和退出率。先留住玩家，别照搬案例增幅。",
+  "links": [
+   [
+    "产品案例",
+    "https://admob.google.com/home/resources/refuel-games-grows-ad-revenue-with-admob-rewarded-ads/"
+   ]
+  ]
+ },
+ {
+  "id": 4,
+  "group": "Agent 服务",
+  "status": "C · 平台案例",
+  "title": "用一段客服演示招募试点",
+  "who": "小团队 · 部署与维护",
+  "proof": "Stripe 记载 Chatbase 公开首个演示后获得付费客户，并同时服务自助用户与企业客户。",
+  "way": "给家具店演示三种咨询，展示能回答、要补资料和必须转人工的边界。先签范围明确的小单再谈维护。",
+  "ai": "用公开说明书做问答库，AI 草拟，人工复核。",
+  "action": "用 20 条已知答案测试，给客户看答错清单和交接流程。只接有文档授权的项目。",
+  "links": [
+   [
+    "支付方案与首单",
+    "https://stripe.com/en-sg/customers/chatbase"
+   ]
+  ]
+ },
+ {
+  "id": 5,
+  "group": "数字产品",
+  "status": "A · 收款记录",
+  "title": "免费模板带出付费工作台",
+  "who": "自由设计师 · 模板包",
+  "proof": "Flowtion 有 Stripe 收入记录，产品列表同时包含免费工具与付费模板。具体引流占比未披露。",
+  "way": "分享一个带匿名样例的改稿表，展示多项目版如何合并交期、工时与修改记录，再提供完整模板。",
+  "ai": "Notion 管数据，AI 生成演示用虚构任务并标明。",
+  "action": "让陌生用户独立复制和填写。记录实际完成与购买，先核对所在地区收款资格。",
+  "links": [
+   [
+    "收入页",
+    "https://trustmrr.com/startup/flowtion"
+   ],
+   [
+    "市集规则",
+    "https://www.notion.com/zh-cn/help/selling-on-marketplace"
+   ]
+  ]
+ },
+ {
+  "id": 6,
+  "group": "内容获客",
+  "status": "C · 平台案例",
+  "title": "在读者离开前给实用样表",
+  "who": "教程读者 · 意向留资",
+  "proof": "Unbounce 披露 Campaign Monitor 在离开意向人群中有 10.8% 转为线索。该数字只衡量留资。",
+  "way": "在长教程末尾放一份可以预览的自查表，愿意复查的读者再主动提交需求，不挡正文。",
+  "ai": "用 copywriting 改写表单说明，Tally 接收自愿反馈。",
+  "action": "单列打开表单、有效提交和首次付费。只下载样表的人不算有效咨询。",
+  "links": [
+   [
+    "案例口径",
+    "https://unbounce.com/customer-case-study/campaign-monitor/"
+   ],
+   [
+    "来源字段",
+    "https://tally.so/help/hidden-fields"
+   ]
+  ]
+ },
+ {
+  "id": 7,
+  "group": "设计服务",
+  "status": "B · 买家评价",
+  "title": "竹家具建模与目录渲染",
+  "who": "家具商家 · 按款或视角",
+  "proof": "Jborgesdesign 的家具建模与目录渲染服务有公开买家评价。",
+  "way": "发布竹椅实物、线框与目录图对照。商家提供尺寸和材质后，先确认一个视角，再报价整套。",
+  "ai": "Blender 建模，AI 只做构图草案与检查表。",
+  "action": "做一把椅子的三视图，写清尺寸依据、源文件归属与改稿次数，记录样稿到询价率。",
+  "links": [
+   [
+    "家具项目",
+    "https://www.fiverr.com/jborgesdesign/do-3d-furniture-interior-modeling-and-rendering"
+   ]
+  ]
+ },
+ {
+  "id": 8,
+  "group": "AI 网站",
+  "status": "C · 平台案例",
+  "title": "免费额度带动演示文档订阅",
+  "who": "学生与团队 · 增量功能",
+  "proof": "Stripe 披露 Gamma 先提供有限免费额度，再引入订阅和团队方案。",
+  "way": "把一段研究笔记变成可预览的答辩页。高频用户需要批量导出或多人协作时再给升级选项。",
+  "ai": "AI 整理原始材料，人工核查引文、图表与版面。",
+  "action": "首轮只看完成第一份文件的人和七日复用人数，实测单次推理成本后再定价。",
+  "links": [
+   [
+    "业务案例",
+    "https://stripe.com/customers/gamma"
+   ]
+  ]
+ },
+ {
+  "id": 9,
+  "group": "设计服务",
+  "status": "B · 买家评价",
+  "title": "为单个产品制作场景图",
+  "who": "小品牌 · 按图包收费",
+  "proof": "Mohamedishakrio 的 AI 商品摄影项目有买家反馈和复购标记，无法据此推算月收入。",
+  "way": "做一组白底原片与场景成图，标明生成区域。先交带标记预览，按客户确认的尺寸交付多平台版本。",
+  "ai": "AI 生成背景，Photoshop 保留真实产品轮廓、商标和比例。",
+  "action": "逐张查边缘、文字、色差和产品结构。用通过率、返工时间评估接单价值。",
+  "links": [
+   [
+    "商品图服务",
+    "https://www.fiverr.com/mohamedishakrio/provide-ai-model-product-promotion-images-for-your-business"
+   ]
+  ]
+ },
+ {
+  "id": 10,
+  "group": "Agent 服务",
+  "status": "B · 买家评价",
+  "title": "表单线索自动分配",
+  "who": "工作室 · 按流程收实施费",
+  "proof": "Rony 的 n8n 自动化项目有客户评价。官方模板提供表单、表格和提醒的实现示例。",
+  "way": "演示一次咨询如何进入表格、消除重复并提醒负责人。卖交付测试、操作文档与故障回退。",
+  "ai": "先用表单和表格，重复录入多了再上 n8n。",
+  "action": "造 10 条匿名测试记录，覆盖缺字段、重复与超时。外发消息保留人工确认。",
+  "links": [
+   [
+    "买家评论",
+    "https://www.fiverr.com/rony_100/build-n8n-workflows-ai-agents-webhooks-and-integrations"
+   ],
+   [
+    "流程模板",
+    "https://n8n.io/workflows/20915-qualify-and-log-form-leads-with-google-sheets-and-slack-alerts/"
+   ]
+  ]
+ },
+ {
+  "id": 11,
+  "group": "数字产品",
+  "status": "A · 收款记录",
+  "title": "出售可复用的网站起步模板",
+  "who": "独立开发者 · 一次性授权",
+  "proof": "ShipFast 的 Stripe 记录显示网站开发模板有实际收入，历史销售额无法代表新模板表现。",
+  "way": "公开一份设计作品集首页和上手演示。把多语切换、案例详情、数据导入做成完整版本。",
+  "ai": "Codex 写组件，Figma 管版式，GitHub 管版本。",
+  "action": "用空白环境测试安装，写明依赖、授权和支持期限。统计成功安装及售后时长。",
+  "links": [
+   [
+    "收款记录",
+    "https://trustmrr.com/startup/shipfast"
+   ]
+  ]
+ },
+ {
+  "id": 12,
+  "group": "AI 网站",
+  "status": "A · 收款记录",
+  "title": "按次销售职业头像包",
+  "who": "求职者 · 单次购买",
+  "proof": "Novaheadshot 的 Stripe 收款和按套餐售卖模式可核查。内容与社区是资料页列出的渠道。",
+  "way": "展示获得授权的前后对照，说明适用场景、失败重做和删除机制，先预览再选整套。",
+  "ai": "用 AI 试背景和光线，人工检查身份一致性。",
+  "action": "用本人照片跑通生成与删除，其他人须明确授权。记录重做率和退款后的每单成本。",
+  "links": [
+   [
+    "支付记录",
+    "https://trustmrr.com/startup/novaheadshot"
+   ]
+  ]
+ },
+ {
+  "id": 13,
+  "group": "设计服务",
+  "status": "B · 买家评价",
+  "title": "概念草图支持产品提案",
+  "who": "初创团队 · 按概念轮次",
+  "proof": "Dro Studio 的工业设计概念草图项目展示服务范围及多条客户评价。",
+  "way": "在作品页放同一需求的三种结构取舍。客户提交使用场景、尺寸和预算后，再定草图轮次。",
+  "ai": "AI 归纳约束，手绘或 CAD 确认比例与机构。",
+  "action": "用竹书桌折叠方案做一张取舍表。合同中区分概念草图、工程建模和打样。",
+  "links": [
+   [
+    "草图项目",
+    "https://www.fiverr.com/dro_studio/do-product-design-concept-sketches-to-describe-your-project"
+   ]
+  ]
+ },
+ {
+  "id": 14,
+  "group": "AI 网站",
+  "status": "A · 收款记录",
+  "title": "细分人群的 AI 影像订阅",
+  "who": "创作者和品牌 · 分档订阅",
+  "proof": "PhotoForge 的 Stripe 收款记录可核查。不同入口短期金额会变化，不能当作固定月收入。",
+  "way": "选一个连续需求，如同一产品的四季素材。先用一张图验证一致性，再试按月更新。",
+  "ai": "图像工具固定参考，Figma 对照品牌规范。",
+  "action": "访谈三家店，先确认是否每月更新。只有单次需求就保留按次服务。",
+  "links": [
+   [
+    "收款记录",
+    "https://trustmrr.com/startup/photoforge"
+   ]
+  ]
+ },
+ {
+  "id": 15,
+  "group": "数字产品",
+  "status": "A · 收款记录",
+  "title": "把移动端基础组件打包",
+  "who": "iOS 开发者 · 源码许可",
+  "proof": "WrapFast 的 SwiftUI 起步包有 Stripe 收款记录。",
+  "way": "用一分钟展示从空白到可试用界面。先放免费组件，完整包加入状态页、说明和测试。",
+  "ai": "SwiftUI、Xcode 和 AI 代码审查，先验证可编译。",
+  "action": "没有真机测试条件时先做网页组件。记录安装失败、买家问题和更新工时。",
+  "links": [
+   [
+    "收款记录",
+    "https://trustmrr.com/startup/juan-jos-vali-o-nistal"
+   ]
+  ]
+ },
+ {
+  "id": 16,
+  "group": "AI 网站",
+  "status": "A · 收款记录",
+  "title": "给现有网站补上内容同步",
+  "who": "作品集维护者 · 嵌入插件",
+  "proof": "Embed Notion Pages 的 Lemon Squeezy 记录显示付费订阅，另有免费方案。",
+  "way": "展示 Notion 改一段文案后作品站同步更新。团队需要样式、权限或批量管理时再升级。",
+  "ai": "Codex 做嵌入演示，只使用已公开样稿。",
+  "action": "先查移动端、加载失败和权限撤销。核算每位活跃客户的支持时间。",
+  "links": [
+   [
+    "收入与分档",
+    "https://trustmrr.com/startup/embed-notion-pages"
+   ]
+  ]
+ },
+ {
+  "id": 17,
+  "group": "内容获客",
+  "status": "C · 平台案例",
+  "title": "搜索长尾问题带来咨询",
+  "who": "企业采购方 · 搜索线索",
+  "proof": "HubSpot 案例中，Signavio 一年内来自自然搜索的优质线索增长 188%。这是增长幅度。",
+  "way": "围绕“竹家具电商渲染需要哪些尺寸”写一篇可直接使用的说明，末尾提供规格核对。",
+  "ai": "Search Console 查搜索词，seo-audit 查页面缺项。",
+  "action": "按查询和页面看有效咨询。排名上涨但没有咨询，先检查来访者是否确实需要报价。",
+  "links": [
+   [
+    "线索案例",
+    "https://www.hubspot.com/case-studies/signavio"
+   ],
+   [
+    "效果报告",
+    "https://support.google.com/webmasters/answer/7042828?hl=zh-Hans"
+   ]
+  ]
+ },
+ {
+  "id": 18,
+  "group": "AI 游戏",
+  "status": "C · 平台案例",
+  "title": "用创作者试玩片验证获客",
+  "who": "手游团队 · 付费投放",
+  "proof": "TikTok 的 Lessmore 案例比较跨渠道安装成本与第七日广告回报，条件包含付费推广。",
+  "way": "让创作者分别展示卡关、逆转和重玩。先测自然回流，确认收入能覆盖成本后再考虑投放。",
+  "ai": "AI 起草脚本，剪映剪真实录屏，素材需获许可。",
+  "action": "按版本看试玩完成、留存与回收金额。自然流量与付费流量分表统计。",
+  "links": [
+   [
+    "投放案例",
+    "https://ads.tiktok.com/business/en-US/inspiration/lessmore-eatventure"
+   ]
+  ]
+ },
+ {
+  "id": 19,
+  "group": "AI 网站",
+  "status": "C · 平台案例",
+  "title": "按月供给广告视频素材",
+  "who": "品牌内容团队 · 订阅",
+  "proof": "Stripe 披露 Arcads 以 AI 广告视频订阅获得收入。工具的收入与一条广告的成交是两项指标。",
+  "way": "向一个品类展示三种开场的同款短片，先用人工交付验证品牌是否需要固定更新。",
+  "ai": "AI 辅助分镜与字幕，成片由客户核对产品和宣传信息。",
+  "action": "只用获授权形象，避免伪造用户体验。比较首轮通过率与次月续订。",
+  "links": [
+   [
+    "订阅案例",
+    "https://stripe.com/customers/arcads"
+   ]
+  ]
+ },
+ {
+  "id": 20,
+  "group": "内容获客",
+  "status": "D · 个人复盘",
+  "title": "西门聪明蛋 XD · 公开做产品的过程",
+  "who": "AI 新手 · 过程内容引流",
+  "proof": "B 站原帖可核对产品选题，抖音有学习记录。第三方样本观察到进度型内容受关注，未核验其净收益。",
+  "way": "每周展示一个普通人能照做的小成果，保留卡点、修正与失败。让读者主动选下一次测试题。",
+  "ai": "手机录屏、剪映和 social，把一个真实实验剪成三个开场。",
+  "action": "第一条就拍“AI 把未验证写成已验证，我怎么改回去”。只统计主动试用和复访。",
+  "links": [
+   [
+    "B 站原帖",
+    "https://www.bilibili.com/video/BV1Je9XBEEUy/"
+   ],
+   [
+    "抖音原帖",
+    "https://www.douyin.com/video/7602296040360228075"
+   ],
+   [
+    "样本拆解",
+    "https://blewup.co/zh/cases/ximen/"
+   ]
+  ]
+ },
+ {
+  "id": 21,
+  "group": "AI 游戏",
+  "status": "D · 个人复盘",
+  "title": "本山德彪 · 微信搜索与激励视频",
+  "who": "微信玩家 · 广告结算",
+  "proof": "《蚂蚁搬画》复盘提及自然搜索、推荐与广告收入。作者有开发经验，收入按自述处理。",
+  "way": "原创一个“竹片归位”拼图，短标题和封面统一。先测能否记住名字、玩完首局并主动再来。",
+  "ai": "AI 编码与微信开发者工具，真机核对触控和中途退出。",
+  "action": "核对当期主体、备案、审核与流量主资格，获准再接自选广告。分别看搜索和推荐留存。",
+  "links": [
+   [
+    "案例与原始线索",
+    "https://100mini.com/zh/showcase/crumb-colony"
+   ],
+   [
+    "接入演示",
+    "https://www.bilibili.com/video/BV1TLR4BtE25/"
+   ]
+  ]
+ },
+ {
+  "id": 22,
+  "group": "数字产品",
+  "status": "D · 个人复盘",
+  "title": "Alex Prokhorov · 模板带来定制",
+  "who": "小团队 · 模板加接单",
+  "proof": "作者在 Framer 社区自报当月有 13 条合格线索、3 个签约。数字未经独立审计。",
+  "way": "模板免费试用，公开一份真实定制前后对比，在服务页明确改版范围和预约条件。",
+  "ai": "Framer 做复用页面，AI 起草交接与多语言文本。",
+  "action": "模板销售、推荐奖励、定制签约分开记。免费复制量不能替代合格咨询量。",
+  "links": [
+   [
+    "作者复盘",
+    "https://www.framer.com/community/posts/LMr7gw1JdE76ckyyPPW6Gd/"
+   ],
+   [
+    "创作者计划",
+    "https://www.framer.com/creators"
+   ]
+  ]
+ },
+ {
+  "id": 23,
+  "group": "AI 游戏",
+  "status": "D · 个人复盘",
+  "title": "Pieter Levels · 网页游戏品牌赞助",
+  "who": "垂直兴趣人群 · 品牌广告位",
+  "proof": "飞行游戏的品牌赞助来自作者公开说法和二次整理。短期收入不代表持续续约。",
+  "way": "做一个点开就玩的原创场景，在创作社区公开迭代。稳定回访后才向合适品牌展示可见位置和频次。",
+  "ai": "Cursor 辅助 Three.js 原型，人工做性能测试。",
+  "action": "先测低配手机、首屏加载和复玩。无稳定流量前不要把潜在赞助当现金收入。",
+  "links": [
+   [
+    "案例拆解",
+    "https://horizontal.one/cases/zh/fly-pieter-com/"
+   ],
+   [
+    "作者主页",
+    "https://pieter.com/~pieter/"
+   ]
+  ]
+ },
+ {
+  "id": 24,
+  "group": "AI 游戏",
+  "status": "D · 个人复盘",
+  "title": "张 sir · 直播间互动玩法",
+  "who": "主播与观众 · 平台分账",
+  "proof": "Tech 星球访谈记录个人开发弹幕游戏的经历。流水还需扣平台、主播等分成。",
+  "way": "先约一位愿意内测的主播，设计观众共同拼装一件家具的互动环节，录下完成和流失时点。",
+  "ai": "AI 生成测试事件，人工验证节奏与内容审核。",
+  "action": "先查平台开放范围和结算规则。一场只测试一种互动，按开发者实收核算。",
+  "links": [
+   [
+    "采访",
+    "https://www.36kr.com/p/3833862243788422"
+   ],
+   [
+    "开放平台",
+    "https://game.open.douyin.com/platform/"
+   ]
+  ]
+ },
+ {
+  "id": 25,
+  "group": "AI 网站",
+  "status": "D · 个人复盘",
+  "title": "一次社区发布到底带来多少访客",
+  "who": "工具作者 · 独立站分发",
+  "proof": "V2EX 作者复盘多个入口带来的访问增量，未给出可验证的利润数据。",
+  "way": "按社区规则发布一次“可复现问题＋免费样例＋求反馈”，只在允许时附项目链接。",
+  "ai": "用渠道参数分入口，表格记录试用问题和次周回访。",
+  "action": "对比同一周的有效咨询。访问多、没有试用时先改第一屏，避免重复发广告。",
+  "links": [
+   [
+    "推广复盘",
+    "https://www.v2ex.com/t/1261434"
+   ]
+  ]
+ },
+ {
+  "id": 26,
+  "group": "内容获客",
+  "status": "D · 个人复盘",
+  "title": "Ahrefs · 免费小工具获取注册",
+  "who": "搜索用户 · 工具带动注册",
+  "proof": "Ahrefs 的团队文章展示免费工具带来搜索访问与注册反馈，未提供可直接套用的付费比例。",
+  "way": "围绕一个问题做免费自查器，结果页完整给结论，需要导出或协作的人再了解扩展版。",
+  "ai": "free-tools 定范围，Codex 实现，Search Console 查查询词。",
+  "action": "跟踪看到示例、完成任务、主动询价三步。没有自然需求时暂停扩功能。",
+  "links": [
+   [
+    "团队复盘",
+    "https://ahrefs.com/blog/saas-marketing/"
+   ],
+   [
+    "搜索指标",
+    "https://support.google.com/webmasters/answer/7042828?hl=zh-Hans"
+   ]
+  ]
+ },
+ {
+  "id": 27,
+  "group": "数字产品",
+  "status": "D · 个人复盘",
+  "title": "Magdalena · 单个网页组件切入",
+  "who": "独立团队 · 组件加推荐",
+  "proof": "Framer 创作者的百日记录区分组件销售、推荐佣金和项目收入，个人披露未经审计。",
+  "way": "发布可交互的作品集对比组件，提供手机预览和无障碍说明；组合多个组件后再考虑整套模板。",
+  "ai": "Framer、AI 辅助编写安装说明和测试用例。",
+  "action": "比较独立安装成功数和售后工时，公开商业推荐关系。",
+  "links": [
+   [
+    "社区记录",
+    "https://www.framer.com/community/posts/66xHb9qf71t3jsBfp8Fcxe/"
+   ],
+   [
+    "创作者计划",
+    "https://www.framer.com/creators"
+   ]
+  ]
+ },
+ {
+  "id": 28,
+  "group": "AI 游戏",
+  "status": "E · 渠道规则",
+  "title": "CrazyGames · 先测网页试玩再分成",
+  "who": "浏览器玩家 · 广告或内购",
+  "proof": "官方区分 Basic Launch 与 Full Launch。基础测试不开变现，满足条件并进入正式阶段后才可分成。",
+  "way": "把原创玩法导出网页版本，测试加载和输入，提交平台评估，按反馈修首局节奏。",
+  "ai": "AI 编写状态测试，开发者接 SDK 并在目标设备上实玩。",
+  "action": "首局开始率、游玩时长、回访和封面点击都要记。测试期广告收入按零算。",
+  "links": [
+   [
+    "平台文档",
+    "https://docs.crazygames.com/"
+   ]
+  ]
+ },
+ {
+  "id": 29,
+  "group": "AI 游戏",
+  "status": "E · 渠道规则",
+  "title": "itch.io · 短篇试玩与自愿支持",
+  "who": "独立玩家 · 下载付费",
+  "proof": "平台支持最低价和自愿多付，收款方式与内容披露须符合当期规则。",
+  "way": "公开一个可通关小关卡，附开发日志和操作说明，再给额外关卡包设定最低价。",
+  "ai": "Godot 制作原型，AI 整理新手反馈，手动核对素材许可。",
+  "action": "分开看访问、下载和付款，发布前检查生成内容披露、支付地区与税务资料。",
+  "links": [
+   [
+    "定价",
+    "https://itch.io/docs/creators/pricing"
+   ],
+   [
+    "收款",
+    "https://itch.io/docs/creators/payments"
+   ],
+   [
+    "内容指南",
+    "https://itch.io/docs/creators/quality-guidelines"
+   ]
+  ]
+ },
+ {
+  "id": 30,
+  "group": "AI 游戏",
+  "status": "E · 渠道规则",
+  "title": "Steam · 试玩、愿望单与发售",
+  "who": "桌面玩家 · 买断",
+  "proof": "Steamworks 提供上架流程、愿望单通知和 AI 内容调查说明。愿望单只代表意向。",
+  "way": "做一段核心循环和可玩样章，提前建立商店页，收集试玩反馈再决定发售时间。",
+  "ai": "AI 帮写测试清单，人工完成可玩性、素材授权与内容披露。",
+  "action": "先核对费用、等待期与主体条件。分别记录愿望单、首发购买和退款。",
+  "links": [
+   [
+    "Steam Direct",
+    "https://partner.steamgames.com/steamdirect?l=english"
+   ],
+   [
+    "愿望单",
+    "https://partner.steamgames.com/doc/marketing/wishlist?language=english"
+   ],
+   [
+    "AI 调查",
+    "https://partner.steamgames.com/doc/gettingstarted/contentsurvey?l=english"
+   ]
+  ]
+ },
+ {
+  "id": 31,
+  "group": "AI 游戏",
+  "status": "E · 渠道规则",
+  "title": "抖音游戏发行人计划 · 接推广任务",
+  "who": "内容创作者 · 按任务结算",
+  "proof": "官方列出厂商发布游戏推广任务和创作者制作带锚点内容的流程。",
+  "way": "挑与设计受众有关的解谜游戏，实玩后讲一个交互亮点，按选中任务要求发布。",
+  "ai": "AI 辅助整理镜头，剪映对齐真实操作。",
+  "action": "先查资质、任务有效期、判定事件和结算范围。播放量不能直接换算报酬。",
+  "links": [
+   [
+    "官方指引",
+    "https://open.douyin.com/platform/resource/docs/ability/game-promotion-ability/start/douyin-game-platform-guide/"
+   ]
+  ]
+ },
+ {
+  "id": 32,
+  "group": "内容获客",
+  "status": "E · 渠道规则",
+  "title": "B 站花火 · 做工具实测商单",
+  "who": "软件品牌 · 合作视频",
+  "proof": "B 站公开花火入驻及合作流程。实际订单取决于账号资质、受众与品牌匹配。",
+  "way": "先发三期同任务对比测试，保留失败镜头和工时，在可接单后提供选题与交付列表。",
+  "ai": "OBS 录屏，剪映标记时间，AI 帮写双语字幕。",
+  "action": "按平台要求标注合作，提前约定使用期限、改稿次数与数据回传。",
+  "links": [
+   [
+    "官方说明",
+    "https://www.bilibili.com/blackboard/activity-BPiQy33YHl.html"
+   ],
+   [
+    "入驻问题",
+    "https://www.bilibili.com/blackboard/activity-zWUGlzmXPK.html"
+   ]
+  ]
+ },
+ {
+  "id": 33,
+  "group": "内容获客",
+  "status": "E · 渠道规则",
+  "title": "小红书蒲公英 · 图文实测合作",
+  "who": "品牌与学生群体 · 内容合作",
+  "proof": "蒲公英帮助中心给出博主合作与品牌入驻指引，存在准入要求。",
+  "way": "把一个作品集修改做成封面、错误、修改、复查四张图，后续用同类样例向匹配品牌展示能力。",
+  "ai": "Figma 统一版式，AI 提炼标题，人工核对原图与结论。",
+  "action": "先看主动询问和试用，商业合作按规则报备。避免诱导站外联系。",
+  "links": [
+   [
+    "平台入口",
+    "https://pgy.xiaohongshu.com/faq"
+   ]
+  ]
+ },
+ {
+  "id": 34,
+  "group": "内容获客",
+  "status": "E · 渠道规则",
+  "title": "抖音星图 · 招募任务试单",
+  "who": "品牌需求方 · 任务报价",
+  "proof": "星图官方说明招募任务的参与和结算模式。",
+  "way": "选择自己能真实演示的设计工具，先提交一段镜头构思，确认入选、授权和交付要求再制作。",
+  "ai": "剪映和 AI 分镜，保留真实使用证据。",
+  "action": "按到款减去素材与制作工时核算，未入选的任务不计订单。",
+  "links": [
+   [
+    "招募规则",
+    "https://www.xingtu.cn/help-center/author/126584"
+   ],
+   [
+    "达人指南",
+    "https://www.xingtu.cn/help-center/author/109194?hide_nav_bar=0"
+   ]
+  ]
+ },
+ {
+  "id": 35,
+  "group": "数字产品",
+  "status": "E · 渠道规则",
+  "title": "Adobe Stock · 可授权的生成素材",
+  "who": "设计师与品牌 · 素材许可",
+  "proof": "Adobe Stock 说明生成内容的标记、权利与审核要求。提交和通过审核均不等于售出。",
+  "way": "围绕一个商业使用场景制作小批量原创背景，写准确检索词并按要求申报 AI 参与。",
+  "ai": "图像生成工具配合 Photoshop 局部检查，禁止使用无权授权的内容。",
+  "action": "先查模型商用条件、肖像和商标，统计获批、许可和返工。",
+  "links": [
+   [
+    "投稿指引",
+    "https://helpx.adobe.com/stock/contributor/submit-your-content/submit-generative-ai-content/submit-generative-ai-content.html"
+   ],
+   [
+    "权利与标记",
+    "https://helpx.adobe.com/stock/contributor/submit-your-content/submit-generative-ai-content/generative-ai-content-guidelines.html"
+   ]
+  ]
+ },
+ {
+  "id": 36,
+  "group": "数字产品",
+  "status": "E · 渠道规则",
+  "title": "Canva Creators · 按场景做模板",
+  "who": "演示与社媒用户 · 创作者版税",
+  "proof": "官方说明模板创作者申请和收益规则。加入资格及收益计算以计划现行页面为准。",
+  "way": "先做一组调研访谈、竞品对照、设计复测版式，测试替换长文本后能否保持易读。",
+  "ai": "Canva 负责可编辑版，AI 仅辅助起草占位文案。",
+  "action": "先核对内容来源和平台生成内容政策，统计实际使用与版税。",
+  "links": [
+   [
+    "申请入口",
+    "https://www.canva.com/creators/templates/"
+   ],
+   [
+    "收益说明",
+    "https://www.canva.com/en_gb/help/canva-creators-program/"
+   ]
+  ]
+ },
+ {
+  "id": 37,
+  "group": "Agent 服务",
+  "status": "E · 渠道规则",
+  "title": "WorkBuddy · 免费技能吸引定制需求",
+  "who": "设计工作室 · 培训与配置",
+  "proof": "官方文档可以核对技能打包规范。免费技能的使用量无法证明有人购买定制服务。",
+  "way": "随技能给一份脱敏输入、合格输出和反例。用户遇到自家模板对接难题时，再谈配置与培训。",
+  "ai": "将固定检查步骤写进 SKILL.md，演示数据与客户资料隔离。",
+  "action": "在空白环境安装，测首次独立完成和七日复用。培训内容、验收与数据处理先约定。",
+  "links": [
+   [
+    "打包文档",
+    "https://open.workbuddy.cn/docs/skill"
+   ],
+   [
+    "使用说明",
+    "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Skills-Market"
+   ]
+  ]
+ },
+ {
+  "id": 38,
+  "group": "AI 网站",
+  "status": "F · 实操教程",
+  "title": "PM 刘搞定 · 从本地原型到可访问网站",
+  "who": "B 站实操 · 发布链路",
+  "proof": "视频简介覆盖 GitHub、Supabase、Vercel 与上线验证，未核验付费结果。",
+  "way": "用一页样例把问题讲清，先部署公开演示，确认确实需要保存数据再接后端。",
+  "ai": "Codex 做页面，GitHub 存代码，托管方案按商业用途核对条款。",
+  "action": "手机无痕打开、完成试用、收到测试提交，三步分别核验。密钥不可写在前端。",
+  "links": [
+   [
+    "视频",
+    "https://www.bilibili.com/video/BV1Sdgk6cE1f/"
+   ],
+   [
+    "托管边界",
+    "https://docs.github.com/zh/pages/getting-started-with-github-pages/github-pages-limits"
+   ]
+  ]
+ },
+ {
+  "id": 39,
+  "group": "AI 网站",
+  "status": "F · 实操教程",
+  "title": "哥飞出海 · 小工具站如何做搜索",
+  "who": "B 站实操 · 搜索获客",
+  "proof": "视频讨论小站与热门搜索词竞争。具体排名和商业结果需自己验证。",
+  "way": "把大词拆成用户要完成的一件事，如“作品集页面英文标题检查”，给真实例子和编辑入口。",
+  "ai": "用 seo-audit 查标题与抓取，Search Console 看搜索词。",
+  "action": "记录索引、点击、有效提交。避免批量生成内容相同的关键词页。",
+  "links": [
+   [
+    "视频",
+    "https://www.bilibili.com/video/BV11B3w65EVY/"
+   ],
+   [
+    "内容质量",
+    "https://developers.google.com/search/docs/fundamentals/creating-helpful-content?hl=zh-cn"
+   ]
+  ]
+ },
+ {
+  "id": 40,
+  "group": "AI 游戏",
+  "status": "F · 实操教程",
+  "title": "三米星球 · 微信小游戏接广告流程",
+  "who": "B 站实操 · 从原型到提审",
+  "proof": "视频介绍环境配置、玩法开发、真机问题和激励视频接入。标题金额未经独立验证。",
+  "way": "先在工具里跑通一局和重玩，再处理审核和广告回调，最后用小范围试玩验证留存。",
+  "ai": "Cursor、Claude、微信开发者工具。AI 拆出胜负、暂停、离线三个测试。",
+  "action": "模拟加载失败、中途关闭、正常看完。只有符合规则时才发奖励，防止重复发放。",
+  "links": [
+   [
+    "教程",
+    "https://www.bilibili.com/video/BV1TLR4BtE25/"
+   ]
+  ]
+ },
+ {
+  "id": 41,
+  "group": "AI 游戏",
+  "status": "F · 实操教程",
+  "title": "火柴 AI · 复盘上线后的小游戏",
+  "who": "B 站复盘 · 运营记录",
+  "proof": "视频以微信小游戏上线 50 天为观察窗。观看量与个人真实收益分开理解。",
+  "way": "给自己的游戏连续记录自然新增、次日回访、广告展示和实收，标记每次版本更新。",
+  "ai": "用表格按首玩日分组，AI 只汇总匿名数据。",
+  "action": "至少看完整一周，分开标记推荐峰值与正常日，先修首局退出点。",
+  "links": [
+   [
+    "视频",
+    "https://www.bilibili.com/video/BV1RQfpYkEpi/"
+   ]
+  ]
+ },
+ {
+  "id": 42,
+  "group": "AI 游戏",
+  "status": "F · 实操教程",
+  "title": "艾薇慕姬卡科技 · AI 辅助上架流程",
+  "who": "B 站实操 · 独立游戏",
+  "proof": "公开教程讨论 AI 游戏开发与 Steam 发布，实际审批以 Steamworks 为准。",
+  "way": "先让三名玩家不看说明玩一局，记录第一处误解。试玩能复现乐趣后再准备商店素材。",
+  "ai": "AI 生成测试用例和英文说明草稿，人工检查内容声明。",
+  "action": "保存每项素材授权和生成方式，核对商店文案与实际体验，别用教程替代上架规则。",
+  "links": [
+   [
+    "视频",
+    "https://www.bilibili.com/video/BV19LM16MEss/"
+   ],
+   [
+    "内容调查",
+    "https://partner.steamgames.com/doc/gettingstarted/contentsurvey?l=english"
+   ]
+  ]
+ },
+ {
+  "id": 43,
+  "group": "内容获客",
+  "status": "F · 实操教程",
+  "title": "西门聪明蛋 XD · 品牌如何被 AI 搜索提及",
+  "who": "B 站观察 · 生成式搜索",
+  "proof": "原帖讨论 GEO，即面向生成式搜索的内容优化。不能从一次回答推断稳定推荐或销量。",
+  "way": "选三个用户真会问的问题，用原创实测、时间、局限和原始链接写成问答页。",
+  "ai": "ai-seo 梳理可引用信息，人工交叉核查。",
+  "action": "记录相同问题的引用、实际访问与咨询。没有引荐数据时只报告可见性。",
+  "links": [
+   [
+    "视频",
+    "https://www.bilibili.com/video/BV1z1uJ61Ea6/"
+   ],
+   [
+    "官方内容指南",
+    "https://developers.google.com/search/docs/fundamentals/creating-helpful-content?hl=zh-cn"
+   ]
+  ]
+ },
+ {
+  "id": 44,
+  "group": "AI 网站",
+  "status": "F · 实操教程",
+  "title": "Cloudflare Pages · 发布静态试用页",
+  "who": "官方实操 · 最小网站",
+  "proof": "Direct Upload 文档给出预构建文件上传方式，适合快速验证能否访问。",
+  "way": "准备含 index.html 的站点目录，选择直接上传，部署后用另一台手机从公开地址测试。",
+  "ai": "Codex 写本地交互，Cloudflare Pages 发布，表单单独接收。",
+  "action": "首屏放结果样张和一个试用按钮。确认提交有回执，再向受众发链接。",
+  "links": [
+   [
+    "部署步骤",
+    "https://developers.cloudflare.com/pages/get-started/direct-upload/"
+   ],
+   [
+    "表单接入",
+    "https://tally.so/help/google-sheets-integration"
+   ]
+  ]
+ },
+ {
+  "id": 45,
+  "group": "AI 网站",
+  "status": "F · 实操教程",
+  "title": "Product Hunt · 英文发布与回访",
+  "who": "官方实操 · 海外首发",
+  "proof": "官方指南介绍发布前准备、推广与发布后回应。榜单位置不能代表付费人数。",
+  "way": "做一段英文演示和可直接试用的页面，解释一个设计问题，在已有受众里邀请真实反馈。",
+  "ai": "launch 检查清单，Figma 做展示图，人工校对英文。",
+  "action": "不要组织刷票。七天后回看激活、复用和试单，保留一页英文案例。",
+  "links": [
+   [
+    "发布指南",
+    "https://help.producthunt.com/en/collections/19793093-launch-guide"
+   ],
+   [
+    "推广规则",
+    "https://help.producthunt.com/en/articles/17734384-5-how-to-promote-your-launch-and-what-to-avoid"
+   ]
+  ]
+ },
+ {
+  "id": 46,
+  "group": "Agent 服务",
+  "status": "F · 实操教程",
+  "title": "Tally · 区分每一条内容带来的询价",
+  "who": "官方实操 · 来源记录",
+  "proof": "可用隐藏字段接收网址参数并将提交同步到表格。参数本身不记录访问。",
+  "way": "给每个平台和内容单独的来源标记，表单只询问必要需求、时间和联系授权。",
+  "ai": "Tally 配置隐藏字段，Google Sheets 收数据，不便使用时采用渠道码手记。",
+  "action": "各入口各交一次测试并核对来源字段，正式统计前剔除测试记录。避免把个人信息放入链接。",
+  "links": [
+   [
+    "隐藏字段",
+    "https://tally.so/help/hidden-fields"
+   ],
+   [
+    "同步表格",
+    "https://tally.so/help/google-sheets-integration"
+   ],
+   [
+    "参数说明",
+    "https://support.google.com/analytics/answer/11242870?hl=en"
+   ]
+  ]
+ },
+ {
+  "id": 47,
+  "group": "Agent 服务",
+  "status": "F · 实操教程",
+  "title": "n8n · 筛出有明确需求的咨询",
+  "who": "官方模板 · 人工确认",
+  "proof": "模板示范表单、资格判断、记录和团队提醒。实际成交仍需双方确认范围与价格。",
+  "way": "先把真实问题、时间范围、联系意愿定成规则。只自动标记缺哪一项，负责人复核后再响应。",
+  "ai": "n8n、Sheets 与内部提醒，AI 辅助分类，不代替人工报价。",
+  "action": "用匿名样例测误判，保留手动处理入口。线索少时直接手记更便于纠错。",
+  "links": [
+   [
+    "工作流",
+    "https://n8n.io/workflows/20915-qualify-and-log-form-leads-with-google-sheets-and-slack-alerts/"
+   ]
+  ]
+ },
+ {
+  "id": 48,
+  "group": "数字产品",
+  "status": "F · 实操教程",
+  "title": "AI 与工业设计 · 从实操到微课",
+  "who": "课程样本 · 小班或录播",
+  "proof": "Udemy 有 Midjourney 与工业设计的公开课程页。课程存在不等于学员都按标价购买。",
+  "way": "用一份原创草图演示从发散到可制造性检查，免费开放一节练习，再征集小班意向。",
+  "ai": "OBS 录屏，AI 辅助字幕，CAD 复核几何。",
+  "action": "先试讲一轮，记录作业完成率与主动报名数，再决定是否录整套课程。",
+  "links": [
+   [
+    "课程样例",
+    "https://www.udemy.com/course/midjourney-industrial-design/"
+   ]
+  ]
+ }
+]

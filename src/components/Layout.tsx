@@ -53,6 +53,12 @@ export function Layout() {
           </nav>
 
           <div className="ml-auto flex items-center gap-2.5">
+            <a
+              href="../"
+              className="rounded-full px-2.5 py-2 text-[12px] text-sub transition hover:bg-card hover:text-ink"
+            >
+              应用商店
+            </a>
             <button
               onClick={openNew}
               className="inline-flex items-center gap-1.5 rounded-full bg-ink px-4 py-2.5 text-[12.5px] font-medium text-bg transition hover:opacity-90 active:scale-95"

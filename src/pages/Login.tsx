@@ -53,13 +53,22 @@ export default function Login({ onDone }: { onDone: (u: User) => void }) {
           initial={{ opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5 }}
-          className="flex items-center gap-2.5"
+          className="flex items-center justify-between gap-2.5"
         >
-          <div className="grid h-9 w-9 place-items-center rounded-xl bg-brand text-[15px] font-bold text-white shadow-brand">稿</div>
-          <div>
-            <p className="text-[15px] font-semibold leading-none tracking-wide">稿程</p>
-            <p className="mt-1 text-[9.5px] uppercase tracking-[0.22em] text-mute">design flow</p>
+          <div className="flex items-center gap-2.5">
+            <div className="grid h-9 w-9 place-items-center rounded-xl bg-brand text-[15px] font-bold text-white shadow-brand">稿</div>
+            <div>
+              <p className="text-[15px] font-semibold leading-none tracking-wide">稿程</p>
+              <p className="mt-1 text-[9.5px] uppercase tracking-[0.22em] text-mute">design flow</p>
+            </div>
           </div>
+          <a
+            href="../"
+            className="shrink-0 rounded-full border border-line bg-card/80 px-3 py-1.5 text-[10.5px] font-medium text-sub transition hover:text-ink"
+            aria-label="返回稿程应用商店"
+          >
+            ← 应用商店
+          </a>
         </motion.div>
 
         <motion.div
@@ -185,6 +194,10 @@ export default function Login({ onDone }: { onDone: (u: User) => void }) {
         </motion.div>
 
         <p className="mt-auto pt-8 text-center text-[10.5px] leading-relaxed text-mute">
+          <a href="../" className="font-medium text-sub underline decoration-line underline-offset-3 transition hover:text-ink">
+            应用商店 · 下载与使用说明
+          </a>
+          <br />
           账号与数据保存在本机 · 不需要网络也能用
           <br />
           登录后可随时同步到自己的电脑

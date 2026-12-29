@@ -1,4 +1,20 @@
-# 稿程 · Gaocheng
+# 稿程 × 设计行动指南
+
+2026-12-29：稿程与设计行动指南合并为一个仓库、一个工作间。
+
+| 入口 | 地址 |
+| --- | --- |
+| 稿程工作间（应用商店 · 下载 · 使用说明） | <https://up-william.github.io/gaocheng-design/> |
+| 稿程网页版 · 登录 / 注册 | <https://up-william.github.io/gaocheng-design/app/> |
+| 设计行动指南 · 在线版 | <https://up-william.github.io/gaocheng-design/guide/> |
+| 下载稿程 Android 安装包 | <https://up-william.github.io/gaocheng-design/downloads/gaocheng-android-v1.0.0-debug.apk> |
+| 下载设计行动指南离线 HTML | <https://up-william.github.io/gaocheng-design/downloads/design-guide-offline.html> |
+
+仓库结构：`src/`、`server/`、`android/`、`scripts/` 等是稿程源代码；`design-guide/` 是设计行动指南的源码、数据与完整历史（独立约定见 `design-guide/AGENTS.md`）；`docs/` 是 GitHub Pages 发布目录（`index.html` 工作间首页、`app/` 构建后的稿程网页版、`guide/` 在线指南、`downloads/` 下载文件和校验值）。
+
+**本机数据保持不变。** 新站与旧网站同在 `up-william.github.io` 同源域名下：设计行动指南继续读写 `paths26.favs`、`paths26.done`、`paths26.growth1`；稿程继续使用原来的 `gc_session`、localStorage 与 IndexedDB 数据库。没有迁移、清空或重命名这些存储键。旧 `gaocheng` 的静态成品由 `docs/app/` 接续；旧 `design-guide` 的历史已合入本仓库的 `design-guide/` 目录。
+
+---
 
 面向设计师的项目进度工作台。把「草图 → 材料 → 建模 → 落地 → 反馈」五个阶段，连同过程图、交付文件、备忘记录在一个项目里；手机 App 与网页端共用同一套数据，通过一个同步码在局域网 / USB 下互通。
 
@@ -6,9 +22,9 @@
 
 ## 线上网页版
 
-- 地址：<https://up-william.github.io/gaocheng/>
-- 仓库：<https://github.com/UP-William/gaocheng>
-- 部署：`npm run build` 后把 `dist/` 内容推到 `main` 根目录，GitHub Pages（legacy，main / root）自动发布；`release-web/` 是整理好的发布副本（含 `.nojekyll` 与 `icon.png`）。
+- 地址：<https://up-william.github.io/gaocheng-design/app/>
+- 仓库：<https://github.com/UP-William/gaocheng-design>
+- 部署：`npm run build` 后把 `dist/` 内容复制到 `docs/app/`；GitHub Pages（legacy，main / docs）自动发布。工作间入口在 `docs/index.html`，下载文件在 `docs/downloads/`。
 - 线上版是纯静态前端，可登录 / 游客使用本机数据；手机⇄电脑联动仍需在电脑上运行 `npm run server`，线上页面不会跨域访问你电脑的 8787。
 
 ## 现在能做什么

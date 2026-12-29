@@ -1,0 +1,2 @@
+af73852eb42782aaeb311ed437c1bd412e68c369aa324d93f90d853ab5743270  gaocheng-android-v1.0.0-debug.apk
+14e10ea6e4d49b40937b816322b1d62b66af478da5e0c4f318cb6113fb765592  design-guide-offline.html
